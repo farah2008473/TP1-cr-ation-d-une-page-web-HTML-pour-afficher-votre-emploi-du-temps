@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <title>Emploi Du temps "Provisoire" __IAIL-S2 </title>
+</head> 
+<style>
+    table{
+        width:100%;
+        border-collapse: collapse;
+    }
+    th{
+        background-color: #d9d9d9;
+    }
+    th,td{
+        border: 1px solid black;
+        padding: 8px;
+        text-align: center;
+        font-size: 13px;
+    }
+</style>
+<body>
+  <h2> Emploi Du temps</h2>
+  <table border="1">
+  <tr>
+    <th>heure</th>
+    <th>9h A 10h30</th>
+    <th>10h30 A 12h</th>
+    <th>12h15 A 13h45</th>
+    <th>13h45 A 15h15</th>
+    <th>15h30 A 17h</th>
+    <th>17h A 1830h</th>
+  </th>
+  <tr>
+      <td>Lundi</td>
+      <td>Programmation et python2 
+        Prof M.Laraqui
+        Cours-Amphi A</td>
+      <td>Algorithme Et Programmation C2
+          Cours-Prof H.Oudani
+          Cours-Amphi A</td>
+      <td>Algorithmes Et Programmation C2<br><span style="color:red;">TD/TP GRP1_salle P2</span><br> Prof H.Oudani</td>
+      <td>Programmation et python2 <br><span style="color:red;">TD/TP Grp3_Salle P2</span><br>Prof A.Elouardi </td>
+      <td>Programmation et python2 <br><span style="color:red;">TD/TP Grp2_Salle P2</span><br> Prof A.Elouardi </td>
+      </tr>
+      <tr>
+            <td>Mardi</td>
+            <td>Programmation et python2 <br><span style="color:red;">TD/TP Grp2_Salle P2</span><br> Prof A.Elouardi </td>
+            <td></td>
+            <td>Digital Skills & Intelligence Artificielle Cours_AmphiA Prof A.Elouardi </td>
+            <td>Digital Skills & Intelligence Artificielle TD/TP_AmphiA Prof A.Elouardi </td>
+            <td></td>
+            <td></td>
+      </tr>
+      <tr>
+            <td>Mercredi</td>
+            <td></td>          
+            <td></td>
+            <td></td>
+            <td>Algorithmes Et Programmation C2<br><span style="color:red;">TD/TP Grp2_salle P2</span><br>Prof H.Oudani</td>
+            <td>Algèbre2 TD_AmphiA Prof I. Boutaayamo </td>
+            <td>Analyse2 TD_Amphi A Prof A.Hadri</td>
+      </tr>
+      <tr>
+            <td>jeudi</td>
+            <td>Traitement Du signale Cours_Amphi A Prof H_Azzahhafi </td>
+            <td>Traitement Du signale TD_Amphi A Prof H_Azzahhafi </td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+      </tr>
+      <tr>
+            <td>Vendredi</td>
+            <td>Algèbre2 Cours_Amphi C Prof I. Boutaayamo </td>
+            <td>Analyse2 Cours_Amphi C Prof A.Hadri</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+      </tr>
+      <tr>
+            <td>Samedi</td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>Programmation Web 1<br><span style="color:red;">TD/TP Grp2_salle P2</span><br>Prof A.Hakem </td>
+            <td>Programmation Web 1 Cours_Salle P1  Prof K.Omari </td>
+            <td>Programmation Web 1<br><span style="color:red;">TD/TP Grp1_salle P2</span><br>Prof K.Omari </td>
+     </tr>
+     </table>
+    </body> 
+   </html>
